@@ -2,11 +2,15 @@
 
 Panduan SQL berbahasa Indonesia untuk yang belum pernah memprogram. Mulainya dari apa itu tabel, dan di bab terakhir pembaca merancang catatan pembelian untuk sebuah toko.
 
+**[Baca panduannya](https://joneyuangga.github.io/sql-101/)**
+
 Isinya 23 bab, 29 latihan, 23 kuis, dan 11 animasi pendek. Ke-177 contohnya dijalankan setiap kali halaman disusun, dan hasil serta pesan error di halaman diambil langsung dari SQLite 3.49.1.
 
 ## Cara membaca
 
-Klik **Code**, pilih **Download ZIP**, ekstrak, lalu buka `index.html` di browser.
+Buka <https://joneyuangga.github.io/sql-101/> di browser, di komputer atau HP.
+
+Untuk membaca tanpa internet, klik **Code**, pilih **Download ZIP**, ekstrak, lalu buka `index.html`.
 
 Kalau animasi atau tombol **Jalankan** tidak bekerja, jalankan `python3 -m http.server 8791` dari folder ini, lalu buka <http://localhost:8791>.
 
